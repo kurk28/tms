@@ -1,3 +1,7 @@
+# Migration
+
+Migrated to https://codeberg.org/kurk28/tell-me-a-story
+
 # Was ist passiert?
 
 Tell me a story, relying on the images you see!
@@ -5,7 +9,6 @@ Tell me a story, relying on the images you see!
 ## Preview
 
 https://tms.askdubovik.workers.dev/
-
 
 ## Usage
 
